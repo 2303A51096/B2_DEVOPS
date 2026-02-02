@@ -1,0 +1,8 @@
+rl.question("Enter two numbers: ", (input) => {
+  let [a, b] = input.split(" ").map(Number);
+  console.log("Add:", a + b);
+  console.log("Sub:", a - b);
+  console.log("Mul:", a * b);
+  console.log("Div:", a / b);
+  rl.close();
+});
